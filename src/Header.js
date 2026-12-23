@@ -85,7 +85,7 @@ const Header = () => {
           </div>
           <div className="sv-topbar-right">
             {/* eslint-disable-next-line jsx-a11y/no-distracting-elements */}
-          <marquee> ... ungaloda existing marquee code ... </marquee>
+          <marquee> Free shipping</marquee>
          <marquee>  <span><FiTruck /> Free Shipping on Orders above ₹999</span>
             <span className="sv-topbar-divider">|</span>
             <span><FiRefreshCw /> Easy Returns</span></marquee>
