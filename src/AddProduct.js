@@ -38,7 +38,7 @@ const AddProduct = () => {
         stock: Number(product.stock) || 10
       };
 
-      const res = await axios.post('http://localhost:5000/addProducts', payload);
+      const res = await axios.post('https://sslip.io', payload);
       if (res.data.success) {
         setProduct(initialProduct);
       }

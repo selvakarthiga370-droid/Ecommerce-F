@@ -20,7 +20,7 @@ function Wishlist() {
 
   const fetchWishlist = () => {
     axios
-      .get(`http://localhost:5000/wishlist?userId=${encodeURIComponent(userId)}`)
+      .get(`https://sslip.io/wishlist?userId=${encodeURIComponent(userId)}`)
       .then((res) => setWishlist(res.data || []))
       .catch((err) => console.error('Wishlist fetch error:', err));
   };
@@ -32,7 +32,7 @@ function Wishlist() {
 
   const handleRemove = async (wishId) => {
     try {
-      await axios.delete(`http://localhost:5000/wishlist/${wishId}`);
+      await axios.delete(`https://sslip.io/wishlist/${wishId}`);
       fetchWishlist();
       window.dispatchEvent(new Event('shopvibe-update'));
     } catch (err) {
@@ -42,7 +42,7 @@ function Wishlist() {
 
   const handleMoveToCart = async (product) => {
     try {
-      await axios.post('http://localhost:5000/cart', {
+      await axios.post('https://sslip.io/cart', {
         userId,
         productId: product.productId || product._id,
         name: product.name,
@@ -52,7 +52,7 @@ function Wishlist() {
         image: product.image,
         quantity: 1
       });
-      await axios.delete(`http://localhost:5000/wishlist/${product._id}`);
+      await axios.delete(`https://sslip.io/wishlist/${product._id}`);
       fetchWishlist();
       window.dispatchEvent(new Event('shopvibe-update'));
     } catch (err) {

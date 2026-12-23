@@ -18,7 +18,7 @@ function Category() {
 
   useEffect(() => {
     axios
-      .get('http://localhost:5000/getCategories')
+      .get('https://sslip.io/getCategories')
       .then((res) => {
         setCategories(res.data || []);
         setLoading(false);

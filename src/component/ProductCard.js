@@ -23,7 +23,7 @@ function ProductCard({ product, wishlist = [], onWishlistChange }) {
   const handleAddToCart = () => {
     if (Number(product.stock) <= 0) return;
     axios
-      .post('http://localhost:5000/cart', {
+      .post('https://sslip.io/cart', {
         userId,
         productId: product._id,
         name: product.name,
@@ -46,7 +46,7 @@ function ProductCard({ product, wishlist = [], onWishlistChange }) {
   const handleToggleWishlist = () => {
     if (wishItem) {
       axios
-        .delete(`http://localhost:5000/wishlist/${wishItem._id}`)
+        .delete(`https://sslip.io/wishlist/${wishItem._id}`)
         .then(() => {
           window.dispatchEvent(new Event('shopvibe-update'));
           if (onWishlistChange) onWishlistChange();
@@ -54,7 +54,7 @@ function ProductCard({ product, wishlist = [], onWishlistChange }) {
         .catch((err) => console.log(err));
     } else {
       axios
-        .post('http://localhost:5000/wishlist', {
+        .post('https://sslip.io/wishlist', {
           userId,
           productId: product._id,
           name: product.name,

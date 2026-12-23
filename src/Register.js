@@ -35,7 +35,7 @@ function Register() {
 
     setLoading(true);
     try {
-      const res = await axios.post('http://localhost:5000/register', {
+      const res = await axios.post('https://sslip.io/register', {
         name: form.name,
         email: form.email,
         phone: form.phone,

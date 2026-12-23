@@ -29,19 +29,19 @@ function Shop() {
     const userId = saved ? JSON.parse(saved)._id : 'guest';
 
     axios
-      .get(`http://localhost:5000/wishlist?userId=${userId}`)
+      .get(`https://sslip.io/wishlist?userId=${userId}`)
       .then((res) => setWishlist(res.data || []))
       .catch((err) => console.log(err));
   };
 
   useEffect(() => {
     axios
-      .get('http://localhost:5000/getCategories')
+      .get('https://sslip.io/getCategories')
       .then((res) => setCategories(res.data || []))
       .catch((err) => console.log(err));
 
     axios
-      .get('http://localhost:5000/getProducts')
+      .get('https://sslip.io/getProducts')
       .then((res) => {
         setProducts(res.data || []);
         setLoading(false);

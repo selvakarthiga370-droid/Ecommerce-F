@@ -23,7 +23,7 @@ function Orders() {
         : '';
 
     axios
-      .get(`http://localhost:5000/orders${query}`)
+      .get(`https://sslip.io/orders${query}`)
       .then((res) => {
         setOrders(res.data || []);
         setLoading(false);

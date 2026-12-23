@@ -15,7 +15,7 @@ function UserLogin() {
     setLoading(true);
 
     try {
-      const res = await axios.post('http://localhost:5000/user-login', { email, password });
+      const res = await axios.post('https://sslip.io/user-login', { email, password });
       if (res.data.success) {
         localStorage.setItem('shopvibe_user', JSON.stringify(res.data.user));
         if (res.data.token) localStorage.setItem('shopvibe_token', res.data.token);
