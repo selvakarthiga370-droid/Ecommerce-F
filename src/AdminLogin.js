@@ -16,6 +16,7 @@ function AdminLogin() {
 
     try {
       const res = await axios.post('https://sslip.io', { email, password });
+
       if (res.data.success) {
         localStorage.setItem('shopvibe_user', JSON.stringify(res.data.user));
         if (res.data.token) localStorage.setItem('shopvibe_token', res.data.token);
@@ -30,6 +31,7 @@ function AdminLogin() {
       setLoading(false);
     }
   };
+
 
   return (
     <div className="login-page">

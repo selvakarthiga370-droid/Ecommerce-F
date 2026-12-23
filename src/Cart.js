@@ -38,7 +38,7 @@ function Cart() {
 
   const fetchCart = () => {
     axios
-          .get(`https://sslip.io/cart?userId=${encodeURIComponent(userId)}`)
+          .get(`https://32.237.100.116.sslip.io/cart?userId=${encodeURIComponent(userId)}`)
 
       .then((res) => setCart(res.data || []))
       .catch((err) => console.error('Cart fetch error:', err));
@@ -55,7 +55,7 @@ function Cart() {
       return;
     }
     try {
-      await axios.put(`https://sslip.io/cart/${cartItemId}`, { quantity: newQty });
+      await axios.put(`https://32.237.100.116.sslip.io/cart/${cartItemId}`, { quantity: newQty });
       fetchCart();
       window.dispatchEvent(new Event('shopvibe-update'));
     } catch (err) {
@@ -65,7 +65,7 @@ function Cart() {
 
   const removeFromCart = async (cartItemId) => {
     try {
-      await axios.delete(`https://sslip.io/cart/${cartItemId}`);
+      await axios.delete(`https://32.237.100.116.sslip.io/cart/${cartItemId}`);
       fetchCart();
       window.dispatchEvent(new Event('shopvibe-update'));
     } catch (err) {
@@ -95,7 +95,7 @@ function Cart() {
         quantity: item.quantity || 1
       }));
 
-      const res = await axios.post('https://sslip.io/orders', {
+      const res = await axios.post('https://32.237.100.116.sslip.io/orders', {
         userId: user?._id,
         ...shipping,
         items,
@@ -103,7 +103,7 @@ function Cart() {
       });
 
       if (res.data.success) {
-        await axios.delete(`https://sslip.io/cart/clear?userId=${encodeURIComponent(userId)}`);
+        await axios.delete(`https://32.237.100.116.sslip.io/cart/clear?userId=${encodeURIComponent(userId)}`);
         setCart([]);
         window.dispatchEvent(new Event('shopvibe-update'));
         window.location.href = '/orders';
