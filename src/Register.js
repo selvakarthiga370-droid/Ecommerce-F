@@ -35,7 +35,7 @@ function Register() {
 
     setLoading(true);
     try {
-      const res = await axios.post('https://32.237.100.116.sslip.io/register', {
+      const res = await axios.post('https://ecommerce-backend-eosin-beta.vercel.app/register', {
         name: form.name,
         email: form.email,
         phone: form.phone,

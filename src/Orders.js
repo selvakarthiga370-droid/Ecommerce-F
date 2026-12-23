@@ -23,7 +23,7 @@ function Orders() {
         : '';
 
     axios
-      .get(`https://32.237.100.116.sslip.io/orders${query}`)
+      .get(`https://ecommerce-backend-eosin-beta.vercel.app/orders${query}`)
       .then((res) => {
         setOrders(res.data || []);
         setLoading(false);

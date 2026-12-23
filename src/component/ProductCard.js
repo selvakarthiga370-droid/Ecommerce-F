@@ -23,7 +23,7 @@ function ProductCard({ product, wishlist = [], onWishlistChange }) {
   const handleAddToCart = () => {
     if (Number(product.stock) <= 0) return;
     axios
-      .post('https://32.237.100.116.sslip.io/cart', {
+      .post('https://ecommerce-backend-eosin-beta.vercel.app/cart', {
         userId,
         productId: product._id,
         name: product.name,
@@ -46,7 +46,7 @@ function ProductCard({ product, wishlist = [], onWishlistChange }) {
   const handleToggleWishlist = () => {
     if (wishItem) {
       axios
-        .delete(`https://32.237.100.116.sslip.io/wishlist/${wishItem._id}`)
+        .delete(`https://ecommerce-backend-eosin-beta.vercel.app/wishlist/${wishItem._id}`)
         .then(() => {
           window.dispatchEvent(new Event('shopvibe-update'));
           if (onWishlistChange) onWishlistChange();
@@ -54,7 +54,7 @@ function ProductCard({ product, wishlist = [], onWishlistChange }) {
         .catch((err) => console.log(err));
     } else {
       axios
-        .post('https://32.237.100.116.sslip.io/wishlist', {
+        .post('https://ecommerce-backend-eosin-beta.vercel.app/wishlist', {
           userId,
           productId: product._id,
           name: product.name,

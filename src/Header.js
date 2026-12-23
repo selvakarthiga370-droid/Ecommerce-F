@@ -35,7 +35,7 @@ const Header = () => {
     const userId = currentUser && currentUser._id ? currentUser._id : 'guest';
 
     axios
-      .get(`https://32.237.100.116.sslip.io/cart?userId=${userId}`)
+      .get(`https://ecommerce-backend-eosin-beta.vercel.app/cart?userId=${userId}`)
       .then((res) => {
         const items = res.data || [];
         let total = 0;
@@ -47,7 +47,7 @@ const Header = () => {
       .catch((err) => console.log(err));
 
     axios
-      .get(`https://32.237.100.116.sslip.io/wishlist?userId=${userId}`)
+      .get(`https://ecommerce-backend-eosin-beta.vercel.app/wishlist?userId=${userId}`)
       .then((res) => {
         setWishlistCount((res.data || []).length);
       })

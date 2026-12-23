@@ -18,7 +18,7 @@ function Category() {
 
   useEffect(() => {
     axios
-      .get('https://32.237.100.116.sslip.io/getCategories')
+      .get('https://ecommerce-backend-eosin-beta.vercel.app/getCategories')
       .then((res) => {
         setCategories(res.data || []);
         setLoading(false);
