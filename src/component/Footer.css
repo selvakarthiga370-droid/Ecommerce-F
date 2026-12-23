@@ -1,0 +1,122 @@
+.sv-footer {
+  background: #111115;
+  color: #d1d5db;
+  padding: 48px 24px;
+  margin-top: 60px;
+}
+
+.sv-footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 2fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.sv-footer-brand p {
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: #9ca3af;
+}
+
+.sv-footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sv-footer-col h4,
+.sv-footer-subscribe h4 {
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.sv-footer-col a {
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.2s ease;
+}
+
+.sv-footer-col a:hover {
+  color: #ffffff;
+}
+
+.sv-footer-subscribe p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.sv-subscribe-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.sv-subscribe-form {
+  display: flex;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 3px;
+  flex: 1;
+  min-width: 240px;
+}
+
+.sv-subscribe-form input {
+  border: none;
+  outline: none;
+  padding: 8px 12px;
+  font-size: 13px;
+  flex: 1;
+  color: #111827;
+}
+
+.sv-subscribe-form button {
+  background: #d9387a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.sv-subscribe-form button:hover {
+  background: #be2664;
+}
+
+.sv-socials {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sv-socials a {
+  color: #ffffff;
+  font-size: 16px;
+  transition: color 0.2s ease;
+}
+
+.sv-socials a:hover {
+  color: #d9387a;
+}
+
+@media (max-width: 900px) {
+  .sv-footer-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .sv-footer-inner {
+    grid-template-columns: 1fr;
+  }
+}

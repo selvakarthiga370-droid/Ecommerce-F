@@ -1,0 +1,123 @@
+.login-page {
+  min-height: 82vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f8;
+  padding: 36px 16px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  padding: 36px 34px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(17, 17, 25, 0.08);
+  border: 1px solid #ececf0;
+}
+
+.login-box h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 800;
+  color: #111115;
+  margin: 0 0 8px;
+}
+
+.login-box > p {
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0 0 24px;
+}
+
+.auth-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box label {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #1f2937;
+}
+
+.login-box input {
+  padding: 11px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.login-box input:focus {
+  border-color: #8b7ef8;
+}
+
+.login-box button {
+  padding: 12px;
+  background: #111115;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.2s ease;
+}
+
+.login-box button:hover:not(:disabled) {
+  background: #272733;
+}
+
+.login-box button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-switch {
+  font-size: 13.5px;
+  color: #4b5563;
+  text-align: center;
+  margin: 18px 0 0;
+}
+
+.login-switch a,
+.back-home {
+  color: #d9387a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-switch a:hover,
+.back-home:hover {
+  text-decoration: underline;
+}
+
+.back-home {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  font-size: 13.5px;
+  color: #111115;
+}
+
+.admin-login-box {
+  border-top: 4px solid #8b7ef8;
+}

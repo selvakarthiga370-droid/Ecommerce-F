@@ -1,0 +1,140 @@
+.sv-cart-page {
+  padding-top: 36px;
+  padding-bottom: 48px;
+  min-height: 75vh;
+}
+
+.sv-cart-empty {
+  text-align: center;
+  padding: 90px 20px;
+  min-height: 68vh;
+}
+
+.sv-empty-icon {
+  font-size: 56px;
+  color: #9ca3af;
+  margin-bottom: 14px;
+}
+
+.sv-cart-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.sv-cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sv-cart-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #ffffff;
+  border: 1px solid #ececf0;
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+
+.sv-cart-item-img {
+  width: 78px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.sv-cart-item-info {
+  flex: 1;
+}
+
+.sv-cart-item-info h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.sv-cart-cat {
+  margin: 0 0 4px;
+  font-size: 12.5px;
+  color: #6b7280;
+}
+
+.sv-cart-price {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #d9387a;
+}
+
+.sv-qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+.sv-qty-controls span {
+  font-weight: 700;
+  min-width: 20px;
+  text-align: center;
+}
+
+.sv-cart-subtotal {
+  font-weight: 800;
+  font-size: 15.5px;
+  min-width: 84px;
+  text-align: right;
+  color: #111115;
+}
+
+.sv-checkout-card {
+  background: #ffffff;
+  border: 1px solid #ececf0;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(17, 17, 25, 0.05);
+}
+
+.sv-summary-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14.5px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.sv-summary-total {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111115;
+}
+
+.sv-checkout-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+  .sv-cart-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 580px) {
+  .sv-cart-item {
+    flex-wrap: wrap;
+  }
+
+  .sv-cart-subtotal {
+    text-align: left;
+  }
+}
